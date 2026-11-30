@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf6f0">
+  <meta name="description" content="Ruang kecil untuk mengingatkanmu betapa kuat dan berharganya dirimu.">
+  <title>Untuk Perempuan Hebat — ruang kecil untukmu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+  <div class="page-glow page-glow-one" aria-hidden="true"></div>
+  <div class="page-glow page-glow-two" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Kembali ke beranda"><span class="brand-mark">♡</span><span>ruang <em>untukmu</em></span></a>
+    <nav aria-label="Navigasi utama">
+      <a href="#surat">Sepucuk surat</a>
+      <a href="#ritual">Ritual kecil</a>
+      <a href="#jurnal">Jurnal</a>
+    </nav>
+    <button class="sound-toggle" id="theme-toggle" type="button" aria-label="Ubah suasana halaman" title="Ubah suasana halaman"><span aria-hidden="true">☼</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> catatan kecil untuk hatimu</div>
+        <h1>Untuk kamu,<br>yang <em>selalu bertahan.</em></h1>
+        <p class="hero-intro">Kamu tumbuh menjadi rumah bagi dirimu sendiri. Lihat sejauh apa langkahmu—pelan-pelan, tapi luar biasa.</p>
+        <a class="primary-button" href="#surat">Ada sesuatu untukmu <span aria-hidden="true">↗</span></a>
+        <div class="hero-signature"><span class="signature-heart">♥</span><span>dibuat dengan bangga, untukmu</span></div>
+      </div>
+      <div class="hero-art" aria-label="Ilustrasi bunga dan pesan untukmu">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-sun"></div><div class="art-flower flower-one">✿</div><div class="art-flower flower-two">✿</div>
+        <div class="art-leaf leaf-one"></div><div class="art-leaf leaf-two"></div>
+        <div class="art-note"><span class="note-sparkle">✦</span><p>kamu sudah<br>melakukan <em>yang terbaik.</em></p><span class="note-underline"></span></div>
+        <span class="floating-word word-one">you are enough</span><span class="floating-word word-two">♡</span>
+      </div>
+      <a class="scroll-hint" href="#surat"><span></span> gulir perlahan</a>
+    </section>
+
+    <section class="letter-section section-wrap" id="surat">
+      <div class="section-kicker">01 — sepucuk surat</div>
+      <div class="letter-card">
+        <div class="letter-stamp" aria-hidden="true">♡</div>
+        <div class="letter-content">
+          <p class="letter-greeting">Hai, perempuan hebat.</p>
+          <h2>Mungkin tidak semua orang tahu seberapa keras kamu <em>berjuang.</em></h2>
+          <p>Kamu belajar berdiri ketika tak ada yang mengajari. Menjadi dewasa, sambil tetap memeluk bagian kecil dari dirimu yang pernah takut. Dan lihat—kamu sampai di sini.</p>
+          <p>Tak apa kalau hari ini lelah. Tak harus selalu kuat, tak perlu membuktikan apa pun. Beristirahat bukan berarti menyerah. Kamu pantas menerima kelembutan yang selama ini kamu berikan pada semua orang.</p>
+          <p class="letter-ending">Aku bangga padamu. Selalu. <span>♡</span></p>
+        </div>
+        <div class="letter-side-note">disimpan<br>untuk hari<br>yang berat <span>↙</span></div>
+      </div>
+    </section>
+
+    <section class="affirmation-section section-wrap" aria-labelledby="affirmation-title">
+      <div class="affirmation-decor" aria-hidden="true">“</div>
+      <div class="section-kicker">sebuah pengingat</div>
+      <h2 id="affirmation-title" class="affirmation-text">Kamu tidak terlambat. Kamu sedang tumbuh dengan caramu sendiri.</h2>
+      <button class="text-button" id="affirmation-next" type="button">bisikkan yang lain <span aria-hidden="true">↻</span></button>
+    </section>
+
+    <section class="ritual-section section-wrap" id="ritual">
+      <div class="section-kicker">02 — ritual kecil, rasa yang besar</div>
+      <div class="section-heading">
+        <div><h2>Bagaimana kabarmu <em>hari ini?</em></h2><p>Tak perlu jawaban yang sempurna. Cukup jujur pada diri sendiri.</p></div>
+        <div class="day-progress" aria-live="polite"><div class="progress-ring" role="progressbar" aria-label="Kebaikan kecil hari ini" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0"><span id="progress-count">0/3</span></div><span>kebaikan kecil<br>untuk dirimu</span></div>
+      </div>
+
+      <div class="ritual-grid">
+        <article class="ritual-card mood-card">
+          <div class="card-topline"><span>01</span><span class="card-icon">☁</span></div>
+          <h3>Pilih yang paling dekat</h3>
+          <p>Perasaanmu valid. Semua boleh hadir.</p>
+          <div class="mood-options" role="group" aria-label="Pilih suasana hati">
+            <button type="button" class="mood-option" data-mood="lelah" aria-label="Lelah"><span>☁️</span><small>lelah</small></button>
+            <button type="button" class="mood-option" data-mood="cemas" aria-label="Cemas"><span>🎏</span><small>cemas</small></button>
+            <button type="button" class="mood-option" data-mood="sedih" aria-label="Sedih"><span>🌧️</span><small>sedih</small></button>
+            <button type="button" class="mood-option" data-mood="kewalahan" aria-label="Kewalahan"><span>🌊</span><small>penuh</small></button>
+            <button type="button" class="mood-option" data-mood="biasa" aria-label="Biasa saja"><span>🌿</span><small>biasa</small></button>
+            <button type="button" class="mood-option" data-mood="lumayan" aria-label="Lumayan"><span>🌤️</span><small>lumayan</small></button>
+            <button type="button" class="mood-option" data-mood="bangga" aria-label="Bangga"><span>🌷</span><small>bangga</small></button>
+            <button type="button" class="mood-option" data-mood="bahagia" aria-label="Bahagia"><span>☀️</span><small>bahagia</small></button>
+          </div>
+          <p class="mood-response" id="mood-response" aria-live="polite">Pilih satu, ya. Aku mendengarkan.</p>
+        </article>
+
+        <article class="ritual-card breathe-card">
+          <div class="card-topline"><span>02</span><span class="card-icon">◌</span></div>
+          <h3>Tarik napas, sayang</h3>
+          <p>Satu menit untuk kembali ke dirimu.</p>
+          <div class="breathing-wrap"><div class="breathing-orb" id="breathing-orb"><span id="breath-label">siap?</span></div></div>
+          <button class="small-button" id="breathe-button" type="button">mulai bernapas <span aria-hidden="true">→</span></button>
+        </article>
+
+        <article class="ritual-card gratitude-card">
+          <div class="card-topline"><span>03</span><span class="card-icon">✎</span></div>
+          <h3>Rayakan satu hal kecil</h3>
+          <p>Hal sederhana yang kamu lakukan hari ini?</p>
+          <form id="gratitude-form">
+            <label class="sr-only" for="gratitude-input">Hal yang kamu syukuri hari ini</label>
+            <input id="gratitude-input" maxlength="120" type="text" placeholder="Hari ini aku berhasil..." autocomplete="off">
+            <button class="small-button" type="submit">simpan untukku <span aria-hidden="true">↗</span></button>
+          </form>
+          <p class="saved-note" id="gratitude-status" aria-live="polite"></p>
+        </article>
+
+        <article class="ritual-card grounding-card">
+          <div class="card-topline"><span>04</span><span class="card-icon">✧</span></div>
+          <h3>Kembali ke saat ini</h3>
+          <p>Grounding lembut dengan pancaindra. Lewati kapan pun kamu mau.</p>
+          <div class="grounding-prompt" id="grounding-prompt" aria-live="polite">Saat siap, kita mulai pelan-pelan.</div>
+          <div class="grounding-progress" id="grounding-progress">5 langkah kecil · tanpa terburu-buru</div>
+          <button class="small-button" id="grounding-button" type="button">mulai grounding <span aria-hidden="true">→</span></button>
+        </article>
+
+        <article class="ritual-card memory-card">
+          <div class="card-topline"><span>05</span><span class="card-icon">❋</span></div>
+          <h3>Temukan pasangan kecil</h3>
+          <p>Cocokkan 3 pasang simbol. Tanpa waktu dan tanpa hukuman—sekadar jeda untuk pikiranmu.</p>
+          <div class="memory-preview" id="memory-preview" aria-hidden="true"><span>✿</span><span>✧</span><span>♡</span></div>
+          <button class="small-button" id="memory-start" type="button">mulai permainan <span aria-hidden="true">→</span></button>
+          <div class="memory-play" id="memory-play" hidden>
+            <div class="memory-progress" id="memory-progress" aria-live="polite">pasangan ditemukan: 0 dari 3</div>
+            <div class="memory-board" id="memory-board" role="group" aria-label="Permainan mencocokkan simbol"></div>
+            <p class="memory-message" id="memory-message" aria-live="polite">Buka dua kartu yang terasa menarik. Tak perlu terburu-buru.</p>
+            <button class="small-button memory-restart" id="memory-restart" type="button" hidden>main lagi <span aria-hidden="true">↻</span></button>
+          </div>
+        </article>
+
+        <article class="ritual-card game-card">
+          <div class="card-topline"><span>06</span><span class="card-icon">✧</span></div>
+          <h3>Taman jeda</h3>
+          <p>Sentuh cahaya yang berpendar. Tanpa timer, tanpa perlu buru-buru.</p>
+          <div class="game-card-art" aria-hidden="true"><span>✿</span><span>✧</span><span>♡</span><span>✦</span></div>
+          <button class="small-button" id="game-open" type="button">masuk ke taman <span aria-hidden="true">→</span></button>
+        </article>
+      </div>
+      <p class="privacy-note"><span aria-hidden="true">♧</span> Catatanmu hanya tersimpan di perangkat ini.</p>
+    </section>
+
+    <section class="calm-game" id="calm-game" role="dialog" aria-modal="true" aria-labelledby="game-title" aria-describedby="game-instructions" hidden>
+      <div class="game-backdrop" aria-hidden="true"></div>
+      <header class="game-header">
+        <div class="game-brand" aria-label="Taman jeda"><span>✿</span> taman jeda</div>
+        <button class="game-exit" id="game-exit" type="button" aria-label="Keluar dari permainan">keluar <span aria-hidden="true">×</span></button>
+      </header>
+      <div class="game-main">
+        <div class="game-heading">
+          <span class="game-kicker">ruang kecil, tanpa tuntutan</span>
+          <h2 id="game-title">Rawat taman <em>kecilmu.</em></h2>
+          <p id="game-instructions">Sentuh 7 cahaya yang berpendar. Ini hanya jeda sejenak—kamu tak perlu melupakan atau menyelesaikan masalahmu sekarang.</p>
+        </div>
+        <div class="game-progress" role="progressbar" aria-label="Cahaya yang terkumpul" aria-valuemin="0" aria-valuemax="7" aria-valuenow="0" aria-live="polite"><span id="game-count">0</span><span class="game-progress-divider">/</span><span>7 cahaya</span></div>
+        <div class="game-sky" id="game-sky" role="group" aria-label="Cahaya yang dapat disentuh"></div>
+        <p class="game-encouragement" id="game-encouragement" aria-live="polite">Pilih satu cahaya yang menarik perhatianmu.</p>
+        <div class="game-result" id="game-result" tabindex="-1" hidden>
+          <div class="game-result-flower" aria-hidden="true"><span>✿</span><i>✧</i></div>
+          <p>Tamanmu tumbuh karena kamu memberinya sedikit perhatian.</p>
+          <p class="game-result-soft">Bawa jeda kecil ini bersamamu. Kamu boleh kembali kapan pun ingin berhenti sejenak.</p>
+          <div class="game-result-actions">
+            <button class="game-replay" id="game-replay" type="button">main sekali lagi <span aria-hidden="true">↻</span></button>
+            <button class="game-return" id="game-return" type="button">kembali ke ritual kecil</button>
+          </div>
+        </div>
+      </div>
+      <p class="game-footer-note">Tidak ada cara yang salah untuk bermain. ♡</p>
+    </section>
+
+    <section class="journal-section section-wrap" id="jurnal">
+      <div class="section-kicker">03 — saat kamu lupa</div>
+      <div class="journal-card">
+        <div class="journal-flower" aria-hidden="true">✿</div>
+        <div><p class="journal-label">surat kecil dari dirimu, untuk dirimu</p><h2>Kamu sudah melewati <em>semuanya</em> sampai hari ini.</h2><p>Tarik napas. Lihat betapa jauh kamu datang. Hal baik masih akan menemukan jalannya kepadamu.</p></div>
+        <button class="heart-button" id="heart-button" type="button" aria-label="Kirim pelukan untuk dirimu" title="Kirim pelukan untuk dirimu"><span>♡</span><small>kirim peluk</small></button>
+      </div>
+      <div class="journal-entry" id="journal-entry" hidden></div>
+    </section>
+
+    <section class="closing-section" id="penutup" aria-labelledby="closing-title">
+      <div class="waterfall" id="waterfall" aria-hidden="true"></div>
+      <div class="closing-moon" aria-hidden="true"></div>
+      <div class="closing-content">
+        <span class="closing-eyebrow"><span></span> sebelum kamu pergi</span>
+        <div class="closing-star" aria-hidden="true">✦</div>
+        <h2 id="closing-title">Semangat!</h2>
+        <p class="closing-message" id="closing-message">Satu langkah kecilmu hari ini tetap berarti. Kamu tidak harus menyelesaikan semuanya sekarang.</p>
+        <div class="closing-signature">Dari Dewan <span aria-label="pelukan hangat">💛</span></div>
+        <div class="closing-actions">
+          <button class="closing-button" id="waterfall-button" type="button">hujani aku dengan semangat <span aria-hidden="true">✦</span></button>
+          <button class="closing-link" id="closing-quote" type="button">bisikkan satu pengingat lagi <span aria-hidden="true">↻</span></button>
+        </div>
+        <div class="closing-footer-note">Kamu boleh kembali ke sini kapan saja. ♡</div>
+      </div>
+      <div class="closing-bottom" aria-hidden="true"><span>kamu sudah cukup</span><span>✧</span><span>tetap lembut pada dirimu</span></div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
