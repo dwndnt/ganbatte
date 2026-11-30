@@ -278,20 +278,43 @@ body.soft-night { --paper: #292a2b; --paper-deep: #303031; --ink: #eee5df; --mut
 @keyframes gardenBloom { from { opacity: .2; transform: scale(.55) rotate(-18deg); } to { opacity: 1; transform: scale(1) rotate(0); } }
 @keyframes memoryPeek { 0%,100% { filter: brightness(1); } 50% { filter: brightness(1.08); } }
 
-@media (max-width: 760px) {
-  .topbar { height: 68px; padding: 0 22px; }.topbar nav { gap: 15px; margin-left: 0; }.topbar nav a { font-size: 10px; }.brand { font-size: 13px; }.sound-toggle { width: 34px; height: 34px; }
-  .hero { padding: 57px 32px 74px; min-height: auto; grid-template-columns: 1fr; }.hero-copy { max-width: 560px; }.hero-art { height: 340px; margin-top: 15px; }.scroll-hint { left: 32px; bottom: 18px; }
+@media (max-width: 820px) {
+  .page-glow { display: none; }
+  .topbar { height: 68px; padding: 0 22px; }.topbar nav { gap: 15px; margin-left: 0; }.topbar nav a { font-size: 10px; }.brand { font-size: 13px; }.sound-toggle { width: 38px; height: 38px; }
+  .hero { padding: 57px 32px 74px; min-height: auto; grid-template-columns: 1fr; }.hero-copy { max-width: 560px; }.hero h1 { font-size: clamp(42px, 7vw, 56px); }.hero-art { height: 320px; margin-top: 12px; }.scroll-hint { left: 32px; bottom: 18px; }
   .letter-section, .ritual-section, .journal-section { padding-left: 25px; padding-right: 25px; }.letter-card { padding: 43px 32px 38px; grid-template-columns: 1fr; }.letter-side-note { display: none; }
-  .ritual-grid { grid-template-columns: 1fr 1fr; }.journal-card { padding: 28px; grid-template-columns: 42px 1fr 70px; gap: 15px; }.journal-card h2 { font-size: 21px; }.journal-flower { font-size: 36px; }
+  .ritual-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }.ritual-card { min-width: 0; padding: 20px; }.ritual-card h3 { font-size: 18px; }.ritual-card > p:not(.mood-response):not(.saved-note) { font-size: 11px; line-height: 1.65; }
+  .mood-option { min-height: 58px; }.mood-option small { font-size: 9px; }.mood-response, .saved-note { font-size: 10px; }
+  .small-button { min-height: 42px; padding: 9px 12px; font-size: 10px; }.primary-button { min-height: 44px; }
+  .journal-card { padding: 26px; grid-template-columns: 38px minmax(0, 1fr) 60px; gap: 12px; }.journal-card h2 { font-size: 21px; }.journal-flower { font-size: 36px; }
+  .game-main { padding-left: 22px; padding-right: 22px; }
 }
 @media (max-width: 480px) {
-  .topbar { padding: 0 17px; }.topbar nav { gap: 11px; }.topbar nav a { font-size: 9px; }.brand { gap: 5px; font-size: 12px; }.sound-toggle { width: 30px; height: 30px; }
-  .hero { padding: 52px 25px 66px; }.hero-art { height: 300px; transform: translate3d(0, var(--hero-parallax, 0px), 0) scale(.88); margin: -3px -15px 0; }.hero-intro { font-size: 12px; }.hero-signature { margin-top: 25px; }
-  .letter-section, .ritual-section, .journal-section { padding-left: 18px; padding-right: 18px; }.letter-card { padding: 42px 23px 34px; }.letter-content h2 { font-size: 24px; }.letter-content > p:not(.letter-greeting):not(.letter-ending) { font-size: 10px; }
-  .affirmation-section { padding: 72px 22px 73px; }.affirmation-text { font-size: 25px; }.section-heading { align-items: flex-start; gap: 12px; }.section-heading h2 { font-size: 26px; }.section-heading p { max-width: 240px; line-height: 1.7; }.day-progress { gap: 6px; font-size: 8px; }.progress-ring { width: 39px; height: 39px; }
-  .ritual-grid { grid-template-columns: 1fr; }.ritual-card, .ritual-card:last-child { grid-column: auto; min-height: 246px; }.mood-options { max-width: 300px; }.journal-card { grid-template-columns: 1fr 67px; gap: 8px; padding: 27px 22px; }.journal-flower { display: none; }.journal-card h2 { font-size: 20px; }.journal-card > div:nth-child(2) > p:last-child { font-size: 9px; }.heart-button span { width: 44px; height: 44px; }.journal-entry { padding: 16px 22px; }
-  .closing-section { min-height: 100vh; min-height: 100svh; padding: 70px 20px 82px; }.closing-moon { top: 8%; width: 62px; height: 62px; }.closing-message { font-size: 14px; }.closing-bottom { gap: 8px; font-size: 7px; letter-spacing: .6px; }
-  .game-header { padding: 16px 18px; }.game-main { padding: 76px 18px 52px; }.game-heading h2 { font-size: 35px; }.game-heading p { font-size: 10px; }.game-sky { height: 28vh; min-height: 180px; }.game-light { width: 48px; font-size: 20px; }.game-result-flower { width: 88px; height: 88px; }.game-result-flower span { font-size: 40px; }.game-result > p:first-of-type { font-size: 20px; }.game-result-actions { flex-direction: column; gap: 9px; }.game-footer-note { bottom: 9px; font-size: 9px; }
+  .topbar { height: auto; min-height: 68px; padding: 8px 17px 6px; flex-wrap: wrap; column-gap: 8px; row-gap: 2px; }
+  .brand { gap: 5px; font-size: 12px; }
+  .sound-toggle { width: 38px; height: 38px; margin-left: auto; }
+  .topbar nav { order: 3; flex: 1 0 100%; justify-content: space-between; gap: 4px; margin: 0; }
+  .topbar nav a { min-height: 40px; display: inline-flex; align-items: center; padding: 4px 5px; font-size: 10px; }
+  .hero { padding: 48px 21px 66px; }.hero h1 { font-size: clamp(39px, 10.5vw, 49px); letter-spacing: -1.6px; }.hero-art { height: 278px; transform: translate3d(0, var(--hero-parallax, 0px), 0) scale(.82); margin: -4px -15px 0; }.hero-intro { font-size: 13px; line-height: 1.8; }.hero-signature { margin-top: 25px; }.scroll-hint { left: 21px; }
+  .letter-section, .ritual-section, .journal-section { padding-left: 16px; padding-right: 16px; }.letter-card { padding: 39px 20px 30px; }.letter-stamp { top: 15px; right: 15px; width: 28px; height: 28px; }.letter-content h2 { font-size: clamp(22px, 6.5vw, 25px); line-height: 1.38; }.letter-content > p:not(.letter-greeting):not(.letter-ending) { font-size: 11px; line-height: 1.85; }
+  .affirmation-section { padding: 66px 18px 68px; }.affirmation-text { font-size: clamp(22px, 7vw, 27px); line-height: 1.42; }
+  .section-heading { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 10px; }.section-heading > div:first-child { min-width: 0; }.section-heading h2 { font-size: clamp(23px, 7vw, 28px); }.section-heading p { max-width: 28ch; font-size: 11px; line-height: 1.65; }.day-progress { gap: 6px; font-size: 8px; }.progress-ring { width: 40px; height: 40px; flex: 0 0 auto; }.progress-ring span { width: 32px; height: 32px; }
+  .ritual-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }.ritual-card, .ritual-card:last-child { grid-column: auto; min-height: 0; padding: 20px; }.ritual-card h3 { font-size: 19px; }.ritual-card > p:not(.mood-response):not(.saved-note) { font-size: 12px; line-height: 1.65; margin-bottom: 12px; }
+  .mood-options { max-width: none; gap: 7px; }.mood-option { min-height: 64px; padding: 8px 3px 7px; }.mood-option span { font-size: 21px; }.mood-option small { font-size: 10px; }.mood-response, .saved-note { min-height: 0; font-size: 11px; }
+  .breathing-wrap { height: 105px; }.small-button { min-height: 44px; font-size: 11px; }.breathe-card .small-button { margin-top: 2px; }#gratitude-form { gap: 12px; }#gratitude-input { min-height: 44px; font-size: 16px; }
+  .grounding-prompt { min-height: 56px; }.grounding-progress { font-size: 9px; }.memory-board { gap: 8px; }.memory-tile { min-height: 54px; }.memory-message { min-height: 0; font-size: 11px; }.memory-restart { margin-top: 8px; }
+  .journal-card { grid-template-columns: minmax(0, 1fr) 54px; align-items: center; gap: 10px; padding: 23px 18px; }.journal-flower { display: none; }.journal-card > div:nth-child(2) { min-width: 0; }.journal-label { font-size: 8px; line-height: 1.6; }.journal-card h2 { font-size: clamp(19px, 6vw, 22px); }.journal-card > div:nth-child(2) > p:last-child { font-size: 11px; line-height: 1.65; }.heart-button span { width: 44px; height: 44px; }.heart-button small { font-size: 9px; }.journal-entry { padding: 16px 18px; }
+  .closing-section { min-height: 100vh; min-height: 100svh; padding: 72px 18px 78px; }.closing-moon { top: 7%; width: 58px; height: 58px; }.closing-content { width: 100%; }.closing-content:before { inset: -36px -24px; }.closing-content h2 { font-size: clamp(48px, 15vw, 68px); letter-spacing: -2px; }.closing-message { max-width: 34ch; font-size: 15px; line-height: 1.65; }.closing-actions { width: 100%; gap: 12px; margin-top: 25px; }.closing-button { max-width: 100%; min-height: 46px; padding: 12px 16px; justify-content: center; font-size: 11px; }.closing-link { min-height: 40px; padding: 8px 4px; font-size: 10px; }.closing-footer-note { margin-top: 25px; }.closing-bottom { gap: 7px; bottom: 18px; font-size: 7px; letter-spacing: .4px; }
+  .game-header { padding: max(12px, env(safe-area-inset-top)) 16px 12px; }.game-exit { min-height: 44px; padding: 10px 16px; font-size: 11px; }.game-main { min-height: calc(100svh - 32px); padding: 78px 16px 14px; justify-content: center; }.game-kicker { font-size: 8px; letter-spacing: 1.5px; }.game-heading h2 { font-size: clamp(30px, 9.5vw, 39px); letter-spacing: -.7px; }.game-heading p { font-size: 12px; line-height: 1.65; }.game-sky { height: clamp(180px, 27svh, 240px); min-height: 180px; }.game-light { width: 46px; font-size: 19px; }.game-encouragement { font-size: 14px; }.game-result-flower { width: 88px; height: 88px; }.game-result-flower span { font-size: 40px; }.game-result > p:first-of-type { font-size: 20px; }.game-result-soft { font-size: 11px; }.game-result-actions { flex-direction: column; gap: 9px; }.game-replay, .game-return { min-height: 44px; padding: 11px 16px; font-size: 10px; }.game-footer-note { position: relative; bottom: auto; padding: 0 12px max(10px, env(safe-area-inset-bottom)); margin: auto 0 0; font-size: 10px; }
+}
+@media (max-width: 360px) {
+  .topbar { padding-right: 13px; padding-left: 13px; }
+  .topbar nav a { padding-right: 2px; padding-left: 2px; font-size: 9px; }
+  .hero { padding-right: 17px; padding-left: 17px; }.hero h1 { font-size: 38px; }.hero-art { transform: translate3d(0, var(--hero-parallax, 0px), 0) scale(.76); margin-right: -20px; margin-left: -20px; }
+  .letter-section, .ritual-section, .journal-section { padding-right: 13px; padding-left: 13px; }.letter-card { padding-right: 17px; padding-left: 17px; }
+  .section-heading { grid-template-columns: minmax(0, 1fr); }.day-progress { justify-self: end; }
+  .ritual-card, .ritual-card:last-child { padding: 18px; }.mood-options { gap: 5px; }.mood-option small { font-size: 9px; }
+  .closing-section { padding-right: 14px; padding-left: 14px; }.closing-bottom { gap: 5px; font-size: 6px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
