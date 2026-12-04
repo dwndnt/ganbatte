@@ -1,0 +1,10 @@
+C:\Users\62240204\Downloads\ruang-untukmu-rust\target\wasm32-unknown-unknown\release\build\leptos_dom/bbbb0fc33849ee4e\out\leptos_dom-bbbb0fc33849ee4e.d: C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\leptos_dom-0.7.8\src\lib.rs C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\leptos_dom-0.7.8\src\helpers.rs C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\leptos_dom-0.7.8\src\macro_helpers\mod.rs C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\leptos_dom-0.7.8\src\logging.rs
+
+C:\Users\62240204\Downloads\ruang-untukmu-rust\target\wasm32-unknown-unknown\release\build\leptos_dom/bbbb0fc33849ee4e\out\libleptos_dom-bbbb0fc33849ee4e.rlib: C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\leptos_dom-0.7.8\src\lib.rs C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\leptos_dom-0.7.8\src\helpers.rs C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\leptos_dom-0.7.8\src\macro_helpers\mod.rs C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\leptos_dom-0.7.8\src\logging.rs
+
+C:\Users\62240204\Downloads\ruang-untukmu-rust\target\wasm32-unknown-unknown\release\build\leptos_dom/bbbb0fc33849ee4e\out\libleptos_dom-bbbb0fc33849ee4e.rmeta: C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\leptos_dom-0.7.8\src\lib.rs C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\leptos_dom-0.7.8\src\helpers.rs C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\leptos_dom-0.7.8\src\macro_helpers\mod.rs C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\leptos_dom-0.7.8\src\logging.rs
+
+C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\leptos_dom-0.7.8\src\lib.rs:
+C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\leptos_dom-0.7.8\src\helpers.rs:
+C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\leptos_dom-0.7.8\src\macro_helpers\mod.rs:
+C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\leptos_dom-0.7.8\src\logging.rs:

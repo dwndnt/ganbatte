@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="theme-color" content="#fbf6f0">
+
+    <meta name="description"
+          content="Ruang kecil untuk mengingatkanmu betapa kuat dan berharganya dirimu.">
+
+    <title>Ruang Untukmu — Sebuah Ruang untuk Bernapas</title>
+
+    <link rel="stylesheet" href="/styles-e1b5168c76e15c17.css" integrity="sha384-EgnozvqQQ5lgILZa9DBBUVcYtqz2X8VfYkb9qDZzTHiOsdp54XcG1f4F1nCFvuFz"/>
+<link rel="modulepreload" href="/ruang-untukmu-rust-db2e151c22a02ddf.js" crossorigin="anonymous" integrity="sha384-kDf5lN1y0dPleWn2zTdT3pkWdIlUJw7H7msMfB73M8T6YsAzqw9pMb9+HBWS300S"><link rel="preload" href="/ruang-untukmu-rust-3d64a3042b92d6d6_bg.wasm" crossorigin="anonymous" integrity="sha384-APchM6xR+YbvyuFSZ3UwXAKIMrkAEXDMbGVXwl3fWNjjtuX8TGZglB1Sf/12EZtE" as="fetch" type="application/wasm"></head>
+
+<body>
+    <div id="app"></div>
+
+    
+<script type="module">
+import init, * as bindings from '/ruang-untukmu-rust-db2e151c22a02ddf.js';
+
+const wasm = await init({ module_or_path: '/ruang-untukmu-rust-3d64a3042b92d6d6_bg.wasm' });
+
+
+window.wasmBindings = bindings;
+
+
+dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
+
+</script>
+</body>
+</html>

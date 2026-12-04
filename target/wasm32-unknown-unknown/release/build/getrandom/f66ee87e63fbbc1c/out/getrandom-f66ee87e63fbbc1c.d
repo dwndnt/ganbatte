@@ -1,0 +1,10 @@
+C:\Users\62240204\Downloads\ruang-untukmu-rust\target\wasm32-unknown-unknown\release\build\getrandom/f66ee87e63fbbc1c\out\getrandom-f66ee87e63fbbc1c.d: C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\getrandom-0.2.17\src\lib.rs C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\getrandom-0.2.17\src\error.rs C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\getrandom-0.2.17\src\util.rs C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\getrandom-0.2.17\src\js.rs
+
+C:\Users\62240204\Downloads\ruang-untukmu-rust\target\wasm32-unknown-unknown\release\build\getrandom/f66ee87e63fbbc1c\out\libgetrandom-f66ee87e63fbbc1c.rlib: C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\getrandom-0.2.17\src\lib.rs C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\getrandom-0.2.17\src\error.rs C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\getrandom-0.2.17\src\util.rs C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\getrandom-0.2.17\src\js.rs
+
+C:\Users\62240204\Downloads\ruang-untukmu-rust\target\wasm32-unknown-unknown\release\build\getrandom/f66ee87e63fbbc1c\out\libgetrandom-f66ee87e63fbbc1c.rmeta: C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\getrandom-0.2.17\src\lib.rs C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\getrandom-0.2.17\src\error.rs C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\getrandom-0.2.17\src\util.rs C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\getrandom-0.2.17\src\js.rs
+
+C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\getrandom-0.2.17\src\lib.rs:
+C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\getrandom-0.2.17\src\error.rs:
+C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\getrandom-0.2.17\src\util.rs:
+C:\Users\62240204\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\getrandom-0.2.17\src\js.rs:

@@ -1,0 +1,39 @@
+[33ma295f7a[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m refs/remotes/origin/HEAD@{Fri Dec 4 15:48:12 2026}: fetch
+[33ma295f7a[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m refs/remotes/origin/main@{Fri Dec 4 15:39:57 2026}: update by push
+[33ma295f7a[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m refs/heads/main@{Fri Dec 4 15:39:47 2026}: commit: Check build WASM
+[33ma295f7a[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m HEAD@{Fri Dec 4 15:39:47 2026}: commit: Check build WASM
+[33mf2e2199[m refs/remotes/origin/main@{Fri Dec 4 15:28:14 2026}: update by push
+[33mf2e2199[m refs/heads/main@{Fri Dec 4 15:28:02 2026}: commit: fixing lagi. capek kali bah
+[33mf2e2199[m HEAD@{Fri Dec 4 15:28:02 2026}: commit: fixing lagi. capek kali bah
+[33m2925f39[m refs/remotes/origin/main@{Fri Dec 4 15:21:28 2026}: update by push
+[33m2925f39[m refs/heads/main@{Fri Dec 4 15:21:21 2026}: commit: Fixing masalah build WASM
+[33m2925f39[m HEAD@{Fri Dec 4 15:21:21 2026}: commit: Fixing masalah build WASM
+[33m73e73d5[m refs/remotes/origin/main@{Fri Dec 4 15:16:47 2026}: update by push
+[33m73e73d5[m refs/heads/main@{Fri Dec 4 15:16:24 2026}: commit: Switch rand to small_rng feature to avoid getrandom wasm error
+[33m73e73d5[m HEAD@{Fri Dec 4 15:16:24 2026}: commit: Switch rand to small_rng feature to avoid getrandom wasm error
+[33m2635a69[m refs/remotes/origin/main@{Fri Dec 4 14:28:25 2026}: update by push
+[33m2635a69[m refs/heads/main@{Fri Dec 4 14:28:19 2026}: commit: Switch rand to small_rng feature to avoid getrandom wasm error
+[33m2635a69[m HEAD@{Fri Dec 4 14:28:19 2026}: commit: Switch rand to small_rng feature to avoid getrandom wasm error
+[33m3105a3e[m refs/remotes/origin/main@{Fri Dec 4 14:01:47 2026}: update by push
+[33m3105a3e[m refs/heads/main@{Fri Dec 4 14:01:42 2026}: commit: Use global patch to force getrandom js feature for wasm
+[33m3105a3e[m HEAD@{Fri Dec 4 14:01:42 2026}: commit: Use global patch to force getrandom js feature for wasm
+[33ma5c8bbf[m refs/remotes/origin/main@{Fri Dec 4 13:59:30 2026}: update by push
+[33ma5c8bbf[m refs/heads/main@{Fri Dec 4 13:59:24 2026}: commit: Use global patch to force getrandom js feature for wasm
+[33ma5c8bbf[m HEAD@{Fri Dec 4 13:59:24 2026}: commit: Use global patch to force getrandom js feature for wasm
+[33me7bd5b5[m refs/remotes/origin/main@{Fri Dec 4 13:54:48 2026}: update by push
+[33me7bd5b5[m refs/heads/main@{Fri Dec 4 13:54:44 2026}: commit: Fix rand and getrandom configuration for wasm target
+[33me7bd5b5[m HEAD@{Fri Dec 4 13:54:44 2026}: commit: Fix rand and getrandom configuration for wasm target
+[33m864b439[m refs/remotes/origin/main@{Fri Dec 4 13:49:31 2026}: update by push
+[33m864b439[m refs/heads/main@{Fri Dec 4 13:49:26 2026}: commit: Add cargo patch to enforce getrandom js feature for wasm
+[33m864b439[m HEAD@{Fri Dec 4 13:49:26 2026}: commit: Add cargo patch to enforce getrandom js feature for wasm
+[33m7760a2c[m refs/remotes/origin/main@{Fri Dec 4 13:46:38 2026}: update by push
+[33m7760a2c[m refs/heads/main@{Fri Dec 4 13:46:32 2026}: commit: Add explicit getrandom dependency with js feature for wasm target
+[33m7760a2c[m HEAD@{Fri Dec 4 13:46:32 2026}: commit: Add explicit getrandom dependency with js feature for wasm target
+[33mb742247[m refs/remotes/origin/main@{Fri Dec 4 13:43:16 2026}: update by push
+[33mb742247[m refs/heads/main@{Fri Dec 4 13:43:08 2026}: commit: Fix getrandom feature for wasm32-unknown-unknown target
+[33mb742247[m HEAD@{Fri Dec 4 13:43:08 2026}: commit: Fix getrandom feature for wasm32-unknown-unknown target
+[33m4c1e792[m refs/remotes/origin/main@{Fri Dec 4 13:38:25 2026}: update by push
+[33m4c1e792[m refs/heads/main@{Fri Dec 4 13:37:22 2026}: Branch: renamed refs/heads/master to refs/heads/main
+[33m4c1e792[m HEAD@{Fri Dec 4 13:37:22 2026}: Branch: renamed refs/heads/master to refs/heads/main
+[33m4c1e792[m refs/heads/main@{Fri Dec 4 13:36:59 2026}: commit (initial): masukin rust
+[33m4c1e792[m HEAD@{Fri Dec 4 13:36:59 2026}: commit (initial): masukin rust
