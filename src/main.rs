@@ -6,7 +6,7 @@ mod components;
 mod rng;
 
 use leptos::prelude::*;
-use storage::{AppState, load_state, persist};
+use storage::{load_state, persist};
 use components::*;
 use games::{CalmGame, MemoryGame};
 
@@ -31,8 +31,6 @@ fn App() -> impl IntoView {
     let toggle_theme = move |_| {
         set_night.update(|n| *n = !*n);
     };
-
-    let (grounding_open, set_grounding_open) = signal(false);
 
     view! {
         <div class:soft-night=move || night.get()>
@@ -108,7 +106,6 @@ fn App() -> impl IntoView {
                     <MoodSection
                         state=state
                         set_state=set_state
-                        notify=set_toast
                     />
 
                     <div class="ritual-grid">

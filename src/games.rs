@@ -54,9 +54,6 @@ pub fn CalmGame() -> impl IntoView {
                             {move || {
                                 lights.get().into_iter().enumerate().map(
                                     |(index, symbol)| {
-                                        let encouragement =
-                                            encouragements[index].to_string();
-
                                         view! {
                                             <button
                                                 class="game-light"

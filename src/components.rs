@@ -1,5 +1,6 @@
 
 use leptos::prelude::*;
+use wasm_bindgen::JsCast;
 use crate::data::*;
 use crate::storage::{AppState, persist};
 
@@ -33,7 +34,6 @@ pub fn ProgressCard(state: ReadSignal<AppState>) -> impl IntoView {
 pub fn MoodSection(
     state: ReadSignal<AppState>,
     set_state: WriteSignal<AppState>,
-    notify: WriteSignal<String>,
 ) -> impl IntoView {
     let (response, set_response) = signal(String::new());
 
@@ -61,13 +61,15 @@ pub fn MoodSection(
             <div class="mood-grid">
                 {moods.into_iter().map(|(key, icon, label)| {
                     let key = key.to_string();
+                    let class_key = key.clone();
+                    let aria_key = key.clone();
 
                     view! {
                         <button
                             class="mood-option"
-                            class:selected=move || state.get().mood == key
+                            class:selected=move || state.get().mood == class_key
                             aria-pressed=move || (
-                                state.get().mood == key
+                                state.get().mood == aria_key
                             ).to_string()
                             on:click=move |_| {
                                 set_state.update(|s| {
@@ -163,20 +165,22 @@ pub fn BreathingSection(
 
         let phase_signal = set_phase;
         let seconds_signal = set_seconds;
+        let seconds_read_signal = seconds;
         let active_signal = set_active;
         let state_signal = set_state;
+        let state_read_signal = state;
         let notify_signal = notify;
 
         let callback = wasm_bindgen::closure::Closure::<dyn FnMut()>::new(
             move || {
-                let remaining = seconds_signal.get();
+                let remaining = seconds_read_signal.get();
 
                 if remaining <= 1 {
                     active_signal.set(false);
                     phase_signal.set("indah, ya");
 
                     state_signal.update(|s| s.hugged = true);
-                    persist(&state_signal.get_untracked());
+                    persist(&state_read_signal.get_untracked());
 
                     notify_signal.set(
                         "Kamu memberi dirimu satu menit yang berharga. ♡".to_string()
