@@ -3,6 +3,7 @@ mod data;
 mod storage;
 mod games;
 mod components;
+mod rng;
 
 use leptos::prelude::*;
 use storage::{AppState, load_state, persist};

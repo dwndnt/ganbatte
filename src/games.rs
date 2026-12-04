@@ -1,6 +1,6 @@
 
 use leptos::prelude::*;
-use rand::seq::SliceRandom;
+use crate::rng::SimpleRng;
 
 #[component]
 pub fn CalmGame() -> impl IntoView {
@@ -24,7 +24,8 @@ pub fn CalmGame() -> impl IntoView {
         let mut deck: Vec<String> =
             symbols.iter().map(|s| s.to_string()).collect();
 
-        deck.shuffle(&mut rand::thread_rng());
+        let mut rng = SimpleRng::new();
+        rng.shuffle(&mut deck);
 
         set_lights.set(deck);
         set_count.set(0);
@@ -115,7 +116,8 @@ pub fn MemoryGame() -> impl IntoView {
         let mut cards: Vec<String> =
             symbols.iter().map(|s| s.to_string()).collect();
 
-        cards.shuffle(&mut rand::thread_rng());
+        let mut rng = SimpleRng::new();
+        rng.shuffle(&mut cards);
 
         set_deck.set(cards);
         set_opened.set(Vec::new());

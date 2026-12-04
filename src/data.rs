@@ -1,5 +1,5 @@
 
-use rand::seq::SliceRandom;
+use crate::rng::SimpleRng;
 
 pub const AFFIRMATIONS: &[&str] = &[
     "Kamu tidak terlambat. Kamu sedang tumbuh dengan caramu sendiri.",
@@ -111,26 +111,28 @@ pub fn mood_messages(mood: &str) -> &'static [&'static str] {
 }
 
 pub fn choose_random(items: &[&str]) -> String {
-    let mut rng = rand::thread_rng();
-    items.choose(&mut rng).unwrap_or(&"").to_string()
+    if items.is_empty() {
+        return String::new();
+    }
+    let mut rng = SimpleRng::new();
+    let idx = rng.gen_range(0, items.len());
+    items[idx].to_string()
 }
 
 pub fn choose_different(items: &[&str], current: &str) -> String {
-    let choices: Vec<&&str> = items
+    let choices: Vec<&str> = items
         .iter()
-        .filter(|item| **item != current)
+        .cloned()
+        .filter(|item| *item != current)
         .collect();
 
     if choices.is_empty() {
         return items.first().unwrap_or(&"").to_string();
     }
 
-    let mut rng = rand::thread_rng();
-
-    choices
-        .choose(&mut rng)
-        .map(|item| item.to_string())
-        .unwrap_or_default()
+    let mut rng = SimpleRng::new();
+    let idx = rng.gen_range(0, choices.len());
+    choices[idx].to_string()
 }
 
 pub fn choose_mood_message(mood: &str, current: &str) -> String {
